@@ -37,5 +37,13 @@
       <itunes:duration>115</itunes:duration>
       <enclosure url="https://pitchutw-alt.github.io/youdian-podcast/hosting/ep003_xiaowuya_he_shui.mp3" length="1856199" type="audio/mpeg"/>
     </item>
+    <item>
+      <title>第4集｜猴子撈月</title>
+      <description>月亮掉進水桶裡了！猴子們一個抓一個，從大樹上掛下來撈月亮，撈著撈著月亮碎成亮晶晶。猴奶奶笑著說：抬頭看一看。哇，月亮好好地在天上。</description>
+      <guid isPermaLink="false">youdian-ep004</guid>
+      <pubDate>Sun, 20 Dec 2026 04:46:37 GMT</pubDate>
+      <itunes:duration>104</itunes:duration>
+      <enclosure url="https://pitchutw-alt.github.io/youdian-podcast/hosting/ep004_houzi_lao_yue.mp3" length="1678567" type="audio/mpeg"/>
+    </item>
   </channel>
 </rss>
