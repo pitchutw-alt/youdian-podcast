@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>佑佑點點名</title>
+    <link>https://pitchutw-alt.github.io/youdian-podcast/feed.xml</link>
+    <language>zh-tw</language>
+    <description>給 0–3 歲佑佑的睡前故事。爸爸的聲音，由 AI 語音模型在自家電腦上合成——每個故事都是慢速國語、重複句與擬聲詞，陪佑佑窩在媽媽懷裡，做個甜甜的好夢。</description>
+    <itunes:author>Backen</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://pitchutw-alt.github.io/youdian-podcast/cover_2400.jpg"/>
+    <itunes:category text="Kids"><itunes:category text="Education"/></itunes:category>
+    <image><url>https://pitchutw-alt.github.io/youdian-podcast/cover_2400.jpg</url><title>佑佑點點名</title><link>https://pitchutw-alt.github.io/youdian-podcast</link></image>
+    <item>
+      <title>第1集｜拔地瓜</title>
+      <description>小白兔找到一顆大地瓜，請水牛爺爺、小豬和小鴨一起來拔。一二三，拔呀！噗！地瓜飛上天。</description>
+      <guid isPermaLink="false">youdian-ep001</guid>
+      <pubDate>Thu, 17 Dec 2026 04:46:37 GMT</pubDate>
+      <itunes:duration>118</itunes:duration>
+      <enclosure url="https://pitchutw-alt.github.io/youdian-podcast/ep001_bagua.mp3" length="1902175" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>第2集｜兔兒與龜</title>
+      <description>小白兔和小烏龜比賽跑步。咻一下就到的小白兔睡起午覺，一步一步慢慢走的小烏龜，最後得了勝。</description>
+      <guid isPermaLink="false">youdian-ep002</guid>
+      <pubDate>Fri, 18 Dec 2026 04:46:37 GMT</pubDate>
+      <itunes:duration>135</itunes:duration>
+      <enclosure url="https://pitchutw-alt.github.io/youdian-podcast/ep002_tuer_yu_gui.mp3" length="2171341" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
