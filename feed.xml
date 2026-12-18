@@ -6,6 +6,8 @@
     <language>zh-tw</language>
     <description>給 0–3 歲佑佑的睡前故事。爸爸的聲音，由 AI 語音模型在自家電腦上合成——每個故事都是慢速國語、重複句與擬聲詞，陪佑佑窩在媽媽懷裡，做個甜甜的好夢。</description>
     <itunes:author>Backen</itunes:author>
+    <managingEditor>pitchu_tw@hotmail.com (Backen)</managingEditor>
+    <webMaster>pitchu_tw@hotmail.com (Backen)</webMaster>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://pitchutw-alt.github.io/youdian-podcast/hosting/cover_2400.jpg"/>
     <itunes:category text="Kids"><itunes:category text="Education"/></itunes:category>
