@@ -29,5 +29,13 @@
       <itunes:duration>135</itunes:duration>
       <enclosure url="https://pitchutw-alt.github.io/youdian-podcast/hosting/ep002_tuer_yu_gui.mp3" length="2171341" type="audio/mpeg"/>
     </item>
+    <item>
+      <title>第3集｜小烏鴉喝水</title>
+      <description>好熱的夏天，小烏鴉好渴。罐子好深，水好少，嘴巴伸不到。丟一顆小石子，咚！丟兩顆，咚！水慢慢升上來，小烏鴉開開心心喝個飽。</description>
+      <guid isPermaLink="false">youdian-ep003</guid>
+      <pubDate>Sat, 19 Dec 2026 04:46:37 GMT</pubDate>
+      <itunes:duration>115</itunes:duration>
+      <enclosure url="https://pitchutw-alt.github.io/youdian-podcast/hosting/ep003_xiaowuya_he_shui.mp3" length="1856199" type="audio/mpeg"/>
+    </item>
   </channel>
 </rss>
